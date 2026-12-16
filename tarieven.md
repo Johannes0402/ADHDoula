@@ -1,4 +1,4 @@
-# Tarieven van ADHDoula
+# Wat kost een doula? De tarieven van ADHDoula
 
 > Drie geboortepakketten. De volgorde van de punten is steeds dezelfde. Het standaardpakket is Geboorte helder. Alle bedragen zijn inclusief btw. De begeleiding start op 1 december 2026. Een kennismaking kan nu al.
 
@@ -276,9 +276,11 @@ Of in twee termijnen. De eerste voor de eerste afspraak, na de kennismaking. De 
 
 Reiskosten binnen [Tilburg en 30 kilometer](https://www.adhdoula.nl/werkgebied.html) zitten in de prijs. Daarbuiten reken ik € 0,25 per kilometer. Parkeerkosten bij het ziekenhuis reken ik apart.
 
+## Last-minute doula
+
 Last-minute blijft beschikbaar. Die optie gaat in vanaf 1 december 2026, vanaf week 37, en alleen als mijn agenda het toelaat. Dat kost € 900. Er is dan één voorbereidingssessie, als dat nog kan.
 
-## Vergoeding
+## Wordt een doula vergoed?
 
 De basisverzekering vergoedt een doula niet. Een aanvullende verzekering vergoedt soms een deel. Of dat voor jou geldt, check je zelf bij je verzekeraar.
 
