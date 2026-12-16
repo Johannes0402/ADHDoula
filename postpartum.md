@@ -36,12 +36,14 @@ Ik doe geen medische handelingen. Ik doe geen zwaar huishouden. De kraamzorg bli
 
 Je partner mag erbij zijn, als je dat wilt. Je weet van tevoren wanneer ik kom, en hoe lang.
 
-## Naast de kraamzorg
+Raak je na de bevalling snel overprikkeld, dan mag een bezoek rustig en kort zijn.
 
-De kraamzorg doet haar eigen werk. Ik kom ernaast, voor jou.
+## Hulp na de kraamweek, naast de kraamzorg
+
+De kraamzorg doet haar eigen werk in de kraamtijd. Ik kom ernaast, voor jou.
 
 In een geboortepakket kom ik twee keer na de bevalling. Eén keer in de eerste week. Eén keer na 6 weken. Losse postpartumbegeleiding is na de kraamweek, als het huis weer voller wordt. [Wat ik wel en niet doe](https://www.adhdoula.nl/wel-en-niet.html) staat apart.
 
-Ik kom bij je langs in [Tilburg en tot 30 kilometer](https://www.adhdoula.nl/werkgebied.html). Daarbuiten is de reis bespreekbaar. ADHDoula is er met en voor neurodivergente mensen. Iedereen is welkom. [Ik ben Kayleigh Huijbregts.](https://www.adhdoula.nl/over-mij.html)
+Ik kom bij je langs in [Tilburg en tot 30 kilometer](https://www.adhdoula.nl/werkgebied.html). Daarbuiten is de reis bespreekbaar. ADHDoula is er met en voor neurodivergente mensen. Ik heb zelf ADHD en autisme. Iedereen is welkom. [Ik ben Kayleigh Huijbregts.](https://www.adhdoula.nl/over-mij.html)
 
 [Begeleiding bij de geboorte zelf](https://www.adhdoula.nl/geboorte.html) staat op een aparte pagina. De bedragen staan bij de [tarieven](https://www.adhdoula.nl/tarieven.html). Korte antwoorden staan bij de [vragen](https://www.adhdoula.nl/vragen.html).
