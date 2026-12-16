@@ -8,7 +8,7 @@
 
 Ik geef steun. De medische zorg blijft bij de verloskundige of de arts.
 
-## Wat een doula is
+## Wat een doula is, en het verschil met de verloskundige en kraamzorg
 
 Een doula blijft bij je. Niet alleen een uurtje, maar door de bevalling heen. Ik ben geen verloskundige en geen kraamverzorgende. Ik neem hun plek niet in.
 
