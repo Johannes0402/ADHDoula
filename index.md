@@ -64,7 +64,7 @@ Bij de geboorte kom ik [thuis of in het ziekenhuis](https://www.adhdoula.nl/gebo
 
 [Net zwanger?](https://www.adhdoula.nl/net-zwanger.html) Eerst de verloskundige of huisarts. Daarna kan ik ernaast staan.
 
-## Voor wie
+## Een doula voor iedereen, ook voor neurodivergente mensen
 
 ADHDoula is er met en voor neurodivergente mensen. Ik heb zelf ADHD en autisme. Iedereen is welkom. Een diagnose is niet nodig.
 

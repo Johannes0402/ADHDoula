@@ -40,7 +40,7 @@ Pak een briefje. Schrijf drie zinnen, niet meer.
 
 Dat briefje is van jou. Je hoeft het aan niemand te laten zien. Later kan dat briefje het begin zijn van een [geboorteplan](https://www.adhdoula.nl/geboorte.html), als je dat wilt.
 
-## Als je hoofd al veel deed
+## Net zwanger met ADHD: als je hoofd al veel deed
 
 Blij. Bang. Dan weer blij. Dan leeg. Soms binnen een uur. Dat mag er allemaal zijn, net nadat je het weet.
 
@@ -63,6 +63,10 @@ Je hoeft niet te wachten tot de laatste weken. In de kennismaking kijken we of h
 Daarna, als je verder wilt, bereid ik je voor. We maken een geboorteplan in gewone taal en stemmen dat af op jouw wensen en behoeften. Ik ben bij de bevalling, [thuis of in het ziekenhuis](https://www.adhdoula.nl/geboorte.html). Na de kraamweek is er [steun in huis, naast de kraamzorg](https://www.adhdoula.nl/postpartum.html).
 
 [Wat ik wel en niet doe](https://www.adhdoula.nl/wel-en-niet.html) staat apart. Het gebied is [Tilburg en tot 30 kilometer](https://www.adhdoula.nl/werkgebied.html). Daarbuiten is bespreekbaar.
+
+## Ik ben net zwanger en heb ADHD of autisme. Wat helpt?
+
+Maak eerst een afspraak met de verloskundige of de huisarts. Schrijf daarna drie gedachten op een briefje en zet één kleine stap tegelijk. Een pauze mag. Vragen over medicatie of je gezondheid bespreek je met je verloskundige, huisarts of arts. Dat is geen werk voor mij. Wil je weten of ik naast je kan staan, dan kijken we daar in de [kennismaking](https://www.adhdoula.nl/kennismaking.html) naar.
 
 ## Wil je dat ik ernaast sta?
 
